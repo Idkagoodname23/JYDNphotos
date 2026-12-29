@@ -1,0 +1,107 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JYDNphotos | Photography</title>
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+}
+.logo { font-size: 25px; font-weight: bold; }
+a { color: white; text-decoration: none; }
+.hero {
+  padding: 110px 8%;
+  text-align: center;
+}
+.hero h1 { font-size: clamp(45px, 9vw, 90px); }
+.hero p { color: #aaa; }
+.button {
+  display: inline-block;
+  padding: 15px 25px;
+  border: 1px solid white;
+  margin-top: 20px;
+}
+section { padding: 65px 8%; }
+h2 { font-size: 35px; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+.gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+.price {
+  border-top: 1px solid #444;
+  padding: 20px 0;
+}
+footer {
+  padding: 35px 8%;
+  border-top: 1px solid #333;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">JYDNphotos.</div>
+  <a href="#contact">CONTACT</a>
+</header>
+
+<div class="hero">
+  <h1>CAPTURE THE MOMENT.</h1>
+  <p>Automotive & Sports Photography | Utah</p>
+  <a class="button" href="https://www.instagram.com/JYDNphotos/">
+    BOOK A SESSION
+  </a>
+</div>
+
+<section>
+  <h2>ABOUT</h2>
+  <p>Capturing cars, athletes, and moments worth remembering.</p>
+</section>
+
+<section>
+  <h2>PORTFOLIO</h2>
+  <div class="gallery">
+    <img src="assets/baseball-sunset.webp" alt="Baseball photography">
+    <img src="assets/civic-close.webp" alt="Car photography">
+    <img src="assets/civic-wide.webp" alt="Automotive photography">
+  </div>
+</section>
+
+<section>
+  <h2>PRICING</h2>
+  <div class="price">Solo — $10</div>
+  <div class="price">2–6 People — $15 each</div>
+  <div class="price">8+ People — $25 each</div>
+  <p>First session is FREE for new clients!</p>
+  <p>Payment: Apple Pay & Venmo</p>
+</section>
+
+<section id="contact">
+  <h2>LET'S WORK TOGETHER.</h2>
+  <a class="button" href="https://www.instagram.com/JYDNphotos/">
+    MESSAGE ON INSTAGRAM
+  </a>
+</section>
+
+<footer>© 2026 JYDNphotos. All rights reserved.</footer>
+</body>
+</html>
